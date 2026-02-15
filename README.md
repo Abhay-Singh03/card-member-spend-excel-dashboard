@@ -38,12 +38,12 @@ The dashboard is built entirely in **Microsoft Excel**, focusing on real-world K
 ## 📊 Dashboard Preview
 
 ### 🔹 Executive Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ---
 
 ### 🔹 Pivot Table Structure
-![Pivot Tables](screenshots/pivot_tables.png)
+![Pivot Tables](Screenshots/pivot_tables.png)
 
 
 ---
