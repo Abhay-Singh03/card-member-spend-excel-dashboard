@@ -38,7 +38,7 @@ The dashboard is built entirely in **Microsoft Excel**, focusing on real-world K
 ## 📊 Dashboard Preview
 
 ### 🔹 Executive Dashboard
-![Dashboard](Screenshots/dashboard.png)
+![Dashboard](Screenshots/Dashboard.png)
 
 ---
 
