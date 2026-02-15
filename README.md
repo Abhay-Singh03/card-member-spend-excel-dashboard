@@ -35,8 +35,16 @@ The dashboard is built entirely in **Microsoft Excel**, focusing on real-world K
 
 ---
 
-## 📈 Dashboard Preview
-Screenshots are available in the `/Screenshots` folder.
+## 📊 Dashboard Preview
+
+### 🔹 Executive Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+### 🔹 Pivot Table Structure
+![Pivot Tables](screenshots/pivot_tables.png)
+
 
 ---
 
